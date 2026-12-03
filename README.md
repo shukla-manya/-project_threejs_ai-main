@@ -121,5 +121,26 @@ Full Stack Web Developer | MERN Stack Developer
 This project was developed and customized by Manya Shukla using modern web technologies and 3D graphics integration.
 
 ---
+## 🖼️ Project Preview
+
+<div align="center">
+
+  <img src="https://raw.githubusercontent.com/gauravraj0510/Clothify-AI/main/clothifyai2.png" width="85%" alt="3D T-shirt Customization Interface" />
+
+  **3D T-Shirt Customization**
+
+  <br/>
+
+  <img src="https://imprexa.mx/img/banner.png" width="85%" alt="AI T-Shirt Design Preview" />
+
+  **AI-Powered T-Shirt Design Inspiration**
+
+  <br/>
+
+  <img src="https://cdn.prod.website-files.com/66efb32c9fcc1c5948f4ae47/66fa67099501731ffc9bd1e2_3Dmockup.jpg" width="85%" alt="3D T-Shirt Mockup" />
+
+  **Interactive 3D Preview Inspiration**
+
+</div>
 
 ⭐ If you like this project, don't forget to give it a star!
